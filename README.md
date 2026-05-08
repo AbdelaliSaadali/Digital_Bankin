@@ -407,6 +407,5 @@ https://github.com/AbdelaliSaadali/Digital_Bankin/issues
 
 ## Acknowledgments
 
-- Mohamed Youssfi - Digital Banking course inspiration
-- Spring Security & Angular community
-- OpenAI for AI integration capabilities
+- Mohamed Youssfi - Professor
+
