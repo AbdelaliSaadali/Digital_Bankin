@@ -1,0 +1,16 @@
+package ma.abdelali.digitalbanking.entities;
+
+import jakarta.persistence.*;
+import lombok.*;
+import java.math.BigDecimal;
+
+@Entity
+@DiscriminatorValue("SA")
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class SavingAccount extends BankAccount {
+
+    @Column(name = "interest_rate", nullable = false, precision = 5, scale = 2)
+    private BigDecimal interestRate;
+}
