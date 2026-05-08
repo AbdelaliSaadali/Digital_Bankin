@@ -10,14 +10,12 @@ import ma.abdelali.digitalbanking.exceptions.*;
 import ma.abdelali.digitalbanking.repositories.*;
 import ma.abdelali.digitalbanking.services.BankAccountService;
 import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageImpl;
 import org.springframework.data.domain.Pageable;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.math.BigDecimal;
-import java.time.Instant;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -166,7 +164,7 @@ public class BankAccountServiceImpl implements BankAccountService {
     @Transactional(readOnly = true)
     public BankAccountDTO getBankAccount(String accountId) {
         BankAccount account = bankAccountRepository.findById(accountId)
-                .orElseThrow(() -> new BankAccountNotFoundException(accountId));
+            .orElseThrow(() -> new BankAccountNotFoundException(accountId));
         
         if (account instanceof CurrentAccount) {
             return mapCurrentAccountToDTO((CurrentAccount) account);
@@ -366,7 +364,7 @@ public class BankAccountServiceImpl implements BankAccountService {
     @Override
     @Transactional(readOnly = true)
     public List<AccountOperationDTO> accountHistory(String accountId) {
-        BankAccount account = bankAccountRepository.findById(accountId)
+        bankAccountRepository.findById(accountId)
                 .orElseThrow(() -> new BankAccountNotFoundException(accountId));
 
         return accountOperationRepository.findByBankAccountId(accountId).stream()

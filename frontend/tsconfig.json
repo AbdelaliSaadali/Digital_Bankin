@@ -1,3 +1,5 @@
+  "ignoreDeprecations": "6.0",
+  "rootDir": "./src",
 {
   "compileOnSave": false,
   "compilerOptions": {

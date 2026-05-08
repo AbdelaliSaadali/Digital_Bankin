@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 @Entity
 @DiscriminatorValue("CA")
 @Data
+@EqualsAndHashCode(callSuper=false)
 @AllArgsConstructor
 @NoArgsConstructor
 public class CurrentAccount extends BankAccount {

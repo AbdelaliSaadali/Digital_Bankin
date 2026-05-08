@@ -1,7 +1,6 @@
 package ma.abdelali.digitalbanking.dtos;
 
 import jakarta.validation.constraints.NotNull;
-import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.PositiveOrZero;
 import lombok.*;
 import java.math.BigDecimal;
@@ -23,5 +22,6 @@ public class CreateCurrentAccountRequest {
     @PositiveOrZero(message = "Overdraft must be positive or zero")
     private BigDecimal overDraft;
     
+    @Builder.Default
     private String currency = "MAD";
 }

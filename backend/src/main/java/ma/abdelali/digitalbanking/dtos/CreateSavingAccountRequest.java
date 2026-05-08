@@ -23,5 +23,6 @@ public class CreateSavingAccountRequest {
     @DecimalMin(value = "0.0", inclusive = true, message = "Interest rate must be greater than or equal to 0")
     private BigDecimal interestRate;
     
+    @Builder.Default
     private String currency = "MAD";
 }

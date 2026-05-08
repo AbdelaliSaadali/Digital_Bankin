@@ -32,6 +32,7 @@ public class AppUser {
     private String password;
 
     @Column(nullable = false)
+    @Builder.Default
     private boolean enabled = true;
 
     @ManyToMany(fetch = FetchType.EAGER, cascade = CascadeType.PERSIST)
@@ -40,6 +41,7 @@ public class AppUser {
         joinColumns = @JoinColumn(name = "user_id"),
         inverseJoinColumns = @JoinColumn(name = "role_id")
     )
+    @Builder.Default
     private Set<AppRole> roles = new HashSet<>();
 
     @Column(nullable = false, updatable = false)

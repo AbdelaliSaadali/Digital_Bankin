@@ -1,7 +1,6 @@
 package ma.abdelali.digitalbanking.dtos;
 
 import lombok.*;
-import java.util.List;
 
 @Data
 @AllArgsConstructor
