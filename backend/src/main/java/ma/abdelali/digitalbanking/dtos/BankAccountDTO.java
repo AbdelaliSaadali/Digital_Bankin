@@ -3,6 +3,7 @@ package ma.abdelali.digitalbanking.dtos;
 import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 import lombok.*;
+
 import java.math.BigDecimal;
 import java.time.Instant;
 
